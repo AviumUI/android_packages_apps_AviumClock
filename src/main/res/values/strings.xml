@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clock</string>
+
+    <!-- Bottom navigation tabs -->
+    <string name="tab_alarm">Alarm</string>
+    <string name="tab_clock">Clock</string>
+    <string name="tab_timer">Timer</string>
+    <string name="tab_stopwatch">Stopwatch</string>
+
+    <!-- Common actions -->
+    <string name="action_add">Add</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_snooze">Snooze</string>
+    <string name="action_start">Start</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_lap">Lap</string>
+    <string name="action_add_minute">+1:00</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_close">Close</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_open">Open</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_skip_next">Skip next</string>
+    <string name="action_cancel_skip">Restore</string>
+    <string name="action_dismiss_now">Dismiss now</string>
+
+    <!-- Alarm tab -->
+    <string name="alarm_next_in">Alarm in %1$s</string>
+    <string name="alarm_no_upcoming">No upcoming alarms</string>
+    <string name="alarm_add_cd">Add alarm</string>
+    <string name="alarm_empty_title">No alarms set</string>
+    <string name="alarm_empty_subtitle">Tap + to create your first expressive alarm</string>
+    <string name="alarm_new_title">New alarm</string>
+    <string name="alarm_edit_title">Edit alarm</string>
+    <string name="alarm_label_hint">Alarm label</string>
+    <string name="alarm_repeat_title">Repeat</string>
+    <string name="alarm_repeat_once">Once</string>
+    <string name="alarm_repeat_every_day">Every day</string>
+    <string name="alarm_repeat_weekdays">Weekdays</string>
+    <string name="alarm_repeat_weekends">Weekends</string>
+    <string name="alarm_vibrate">Vibrate</string>
+    <string name="alarm_gentle_fade_in">Gradually increase volume</string>
+    <string name="alarm_ringtone">Ringtone</string>
+    <string name="alarm_ringtone_default">Default alarm sound</string>
+    <string name="alarm_ringtone_silent">Silent</string>
+    <string name="alarm_snooze_duration">Snooze length</string>
+    <string name="alarm_snooze_minutes">%1$d min</string>
+    <string name="alarm_snoozed_until">Snoozed until %1$s</string>
+    <string name="alarm_saved_toast">Alarm set for %1$s</string>
+    <string name="alarm_deleted_toast">Alarm deleted</string>
+    <string name="alarm_snoozed_toast">Snoozed for %1$d min</string>
+    <string name="alarm_ringing_banner">Alarm ringing</string>
+    <string name="timer_ringing_banner">Timer finished</string>
+    <string name="alarm_default_label">Alarm</string>
+    <string name="alarm_skipped_next">Skipping %1$s</string>
+    <string name="alarm_skipped_toast">Next alarm skipped</string>
+    <string name="alarm_skip_cancelled_toast">Next alarm restored</string>
+    <string name="alarm_volume_zero_warning">Alarm volume is muted — turn up alarm volume</string>
+    <string name="alarm_silent_no_vibrate_warning">Silent alarm with vibration off won\'t alert you</string>
+    <string name="alarm_input_mode_keyboard">Switch to keyboard input</string>
+    <string name="alarm_input_mode_dial">Switch to clock dial</string>
+
+    <!-- Day initials (Sunday .. Saturday) -->
+    <string name="day_short_sun">S</string>
+    <string name="day_short_mon">M</string>
+    <string name="day_short_tue">T</string>
+    <string name="day_short_wed">W</string>
+    <string name="day_short_thu">T</string>
+    <string name="day_short_fri">F</string>
+    <string name="day_short_sat">S</string>
+
+    <!-- Day abbreviations -->
+    <string name="day_abbr_sun">Sun</string>
+    <string name="day_abbr_mon">Mon</string>
+    <string name="day_abbr_tue">Tue</string>
+    <string name="day_abbr_wed">Wed</string>
+    <string name="day_abbr_thu">Thu</string>
+    <string name="day_abbr_fri">Fri</string>
+    <string name="day_abbr_sat">Sat</string>
+
+    <!-- Duration fragments -->
+    <string name="duration_less_than_min">less than 1 min</string>
+    <string name="duration_days_hours">%1$d d %2$d hr</string>
+    <string name="duration_days_only">%1$d d</string>
+    <string name="duration_hours_mins">%1$d hr %2$d min</string>
+    <string name="duration_hours_only">%1$d hr</string>
+    <string name="duration_mins_only">%1$d min</string>
+
+    <!-- World Clock tab -->
+    <string name="clock_add_city_cd">Add city</string>
+    <string name="clock_world_cities_title">World cities</string>
+    <string name="clock_empty_cities">Tap + to track time around the world</string>
+    <string name="clock_search_cities_hint">Search cities or timezones</string>
+    <string name="clock_city_picker_title">Add world city</string>
+    <string name="clock_no_cities_found">No matching cities</string>
+    <string name="clock_today">Today</string>
+    <string name="clock_tomorrow">Tomorrow</string>
+    <string name="clock_yesterday">Yesterday</string>
+    <string name="clock_same_time">Same time</string>
+    <string name="clock_hours_ahead">+%1$s hrs</string>
+    <string name="clock_hours_behind">-%1$s hrs</string>
+    <string name="clock_offset_ahead">+%1$s</string>
+    <string name="clock_offset_behind">-%1$s</string>
+    <string name="clock_remove_city_cd">Remove city</string>
+    <string name="clock_local_timezone">Local time</string>
+
+    <!-- Timer tab -->
+    <string name="timer_add_cd">New timer</string>
+    <string name="timer_default_label">Timer</string>
+    <string name="timer_label_hint">Timer label</string>
+    <string name="timer_edit_label_title">Rename timer</string>
+    <string name="timer_presets_title">Quick start</string>
+    <string name="timer_preset_min">%1$dm</string>
+    <string name="timer_expired_label">Time\'s up</string>
+    <string name="timer_paused_label">Paused</string>
+    <string name="timer_running_label">Running</string>
+    <string name="timer_ready_label">Ready</string>
+    <string name="timer_new_sheet_title">Create timer</string>
+    <string name="timer_backspace_cd">Backspace</string>
+    <string name="timer_unit_h">h</string>
+    <string name="timer_unit_m">m</string>
+    <string name="timer_unit_s">s</string>
+
+    <!-- Stopwatch tab -->
+    <string name="stopwatch_lap_number">#%1$02d</string>
+    <string name="stopwatch_fastest">Fastest</string>
+    <string name="stopwatch_slowest">Slowest</string>
+    <string name="stopwatch_laps_title">Laps</string>
+    <string name="stopwatch_lap_split">Split</string>
+    <string name="stopwatch_lap_total">Total</string>
+    <string name="stopwatch_current_lap">Lap %1$d · %2$s</string>
+    <string name="stopwatch_laps_copied">Laps copied to clipboard</string>
+
+    <!-- Settings sheet -->
+    <string name="settings_title">Clock settings</string>
+    <string name="settings_show_analog">Show analog clock</string>
+    <string name="settings_show_analog_desc">Display an expressive analog dial on the Clock tab</string>
+    <string name="settings_default_snooze">Default snooze length</string>
+    <string name="settings_auto_silence">Silence alarms after</string>
+    <string name="settings_auto_silence_value">%1$d min</string>
+    <string name="settings_volume_snooze">Volume buttons snooze</string>
+    <string name="settings_volume_snooze_desc">Press either volume key to snooze a ringing alarm</string>
+    <string name="settings_volume_button_action">Volume button action</string>
+    <string name="settings_volume_action_snooze">Snooze</string>
+    <string name="settings_volume_action_dismiss">Dismiss</string>
+    <string name="settings_volume_action_volume">Control volume</string>
+    <string name="settings_live_updates">Live Updates notifications</string>
+    <string name="settings_live_updates_active">Active for running timers &amp; stopwatch</string>
+    <string name="settings_live_updates_permission">Enable notifications for status bar Live Updates</string>
+    <string name="settings_grant_permission">Allow</string>
+
+    <!-- Notifications & Channels -->
+    <string name="channel_alarm_name">Alarms &amp; Expired Timers</string>
+    <string name="channel_alarm_desc">Full-screen alerts and ringing notifications for alarms and timers</string>
+    <string name="channel_alarm_missed_name">Missed Alarms</string>
+    <string name="channel_alarm_missed_desc">Alerts when an alarm timed out without being dismissed</string>
+    <string name="channel_alarm_upcoming_name">Upcoming Alarms</string>
+    <string name="channel_alarm_upcoming_desc">Advance notification allowing you to dismiss an upcoming alarm early</string>
+    <string name="channel_timer_live_name">Timer Live Updates</string>
+    <string name="channel_timer_live_desc">Ongoing countdown chip in status bar and shade</string>
+    <string name="channel_stopwatch_live_name">Stopwatch Live Updates</string>
+    <string name="channel_stopwatch_live_desc">Ongoing stopwatch chronometer in status bar and shade</string>
+    <string name="notif_timer_running_text">Counting down</string>
+    <string name="notif_timer_paused_text">Paused · %1$s remaining</string>
+    <string name="notif_timer_multi_running_text">%1$d active timers</string>
+    <string name="notif_stopwatch_title">Stopwatch</string>
+    <string name="notif_stopwatch_running_text">Running</string>
+    <string name="notif_stopwatch_running_laps_text">Running · %1$d laps</string>
+    <string name="notif_stopwatch_paused_text">Paused · %1$s</string>
+    <string name="notif_alarm_ringing_text">Tap to open · Swipe or dismiss</string>
+    <string name="notif_timer_expired_title">Timer finished</string>
+    <string name="notif_timer_expired_text">Tap to dismiss</string>
+    <string name="notif_missed_alarm_title">Missed alarm</string>
+    <string name="notif_upcoming_alarm_title">Upcoming alarm</string>
+
+    <!-- Lockscreen Alert -->
+    <string name="alert_snooze_for">Snooze %1$d min</string>
+    <string name="alert_volume_hint">Press volume key to snooze</string>
+    <string name="alert_volume_dismiss_hint">Press volume key to dismiss</string>
+    <string name="alert_slide_to_dismiss">Slide to dismiss</string>
+    <string name="alert_queued_more">+%1$d more ringing</string>
+</resources>

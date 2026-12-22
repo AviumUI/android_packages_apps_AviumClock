@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">時鐘</string>
+
+    <!-- Bottom navigation tabs -->
+    <string name="tab_alarm">鬧鐘</string>
+    <string name="tab_clock">時鐘</string>
+    <string name="tab_timer">計時器</string>
+    <string name="tab_stopwatch">碼錶</string>
+
+    <!-- Common actions -->
+    <string name="action_add">新增</string>
+    <string name="action_save">儲存</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_delete">刪除</string>
+    <string name="action_dismiss">關閉</string>
+    <string name="action_snooze">貪睡</string>
+    <string name="action_start">開始</string>
+    <string name="action_pause">暫停</string>
+    <string name="action_resume">繼續</string>
+    <string name="action_reset">重設</string>
+    <string name="action_lap">分圈</string>
+    <string name="action_add_minute">+1:00</string>
+    <string name="action_settings">設定</string>
+    <string name="action_close">關閉</string>
+    <string name="action_edit">編輯</string>
+    <string name="action_open">開啟</string>
+    <string name="action_undo">復原</string>
+    <string name="action_copy">複製</string>
+    <string name="action_skip_next">略過下次響鈴</string>
+    <string name="action_cancel_skip">恢復響鈴</string>
+    <string name="action_dismiss_now">立即關閉</string>
+
+    <!-- Alarm tab -->
+    <string name="alarm_next_in">%1$s後響鈴</string>
+    <string name="alarm_no_upcoming">目前沒有即將響鈴的鬧鐘</string>
+    <string name="alarm_add_cd">新增鬧鐘</string>
+    <string name="alarm_empty_title">尚無鬧鐘</string>
+    <string name="alarm_empty_subtitle">點擊 + 建立你的第一個鬧鐘</string>
+    <string name="alarm_new_title">新增鬧鐘</string>
+    <string name="alarm_edit_title">編輯鬧鐘</string>
+    <string name="alarm_label_hint">鬧鐘標籤</string>
+    <string name="alarm_repeat_title">重複</string>
+    <string name="alarm_repeat_once">僅響一次</string>
+    <string name="alarm_repeat_every_day">每天</string>
+    <string name="alarm_repeat_weekdays">平日</string>
+    <string name="alarm_repeat_weekends">週末</string>
+    <string name="alarm_vibrate">震動</string>
+    <string name="alarm_gentle_fade_in">鈴聲漸強</string>
+    <string name="alarm_ringtone">鈴聲</string>
+    <string name="alarm_ringtone_default">預設鬧鐘鈴聲</string>
+    <string name="alarm_ringtone_silent">靜音</string>
+    <string name="alarm_snooze_duration">貪睡間隔</string>
+    <string name="alarm_snooze_minutes">%1$d 分鐘</string>
+    <string name="alarm_snoozed_until">已延後至 %1$s</string>
+    <string name="alarm_saved_toast">將於 %1$s 後響鈴</string>
+    <string name="alarm_deleted_toast">已刪除鬧鐘</string>
+    <string name="alarm_snoozed_toast">將於 %1$d 分鐘後再次響鈴</string>
+    <string name="alarm_ringing_banner">鬧鐘正在響鈴</string>
+    <string name="timer_ringing_banner">計時器已結束</string>
+    <string name="alarm_default_label">鬧鐘</string>
+    <string name="alarm_skipped_next">已略過 %1$s</string>
+    <string name="alarm_skipped_toast">已略過下次響鈴</string>
+    <string name="alarm_skip_cancelled_toast">已恢復下次響鈴</string>
+    <string name="alarm_volume_zero_warning">目前鬧鐘音量為 0，請調大鬧鐘音量以免錯過</string>
+    <string name="alarm_silent_no_vibrate_warning">鈴聲為靜音且未開啟震動，響鈴時將無提示</string>
+    <string name="alarm_input_mode_keyboard">切換為鍵盤輸入</string>
+    <string name="alarm_input_mode_dial">切換為錶盤選擇</string>
+
+    <!-- Day initials (Sunday .. Saturday) -->
+    <string name="day_short_sun">日</string>
+    <string name="day_short_mon">一</string>
+    <string name="day_short_tue">二</string>
+    <string name="day_short_wed">三</string>
+    <string name="day_short_thu">四</string>
+    <string name="day_short_fri">五</string>
+    <string name="day_short_sat">六</string>
+
+    <!-- Day abbreviations -->
+    <string name="day_abbr_sun">週日</string>
+    <string name="day_abbr_mon">週一</string>
+    <string name="day_abbr_tue">週二</string>
+    <string name="day_abbr_wed">週三</string>
+    <string name="day_abbr_thu">週四</string>
+    <string name="day_abbr_fri">週五</string>
+    <string name="day_abbr_sat">週六</string>
+
+    <!-- Duration fragments -->
+    <string name="duration_less_than_min">不到 1 分鐘</string>
+    <string name="duration_days_hours">%1$d 天 %2$d 小時</string>
+    <string name="duration_days_only">%1$d 天</string>
+    <string name="duration_hours_mins">%1$d 小時 %2$d 分鐘</string>
+    <string name="duration_hours_only">%1$d 小時</string>
+    <string name="duration_mins_only">%1$d 分鐘</string>
+
+    <!-- World Clock tab -->
+    <string name="clock_add_city_cd">新增城市</string>
+    <string name="clock_world_cities_title">世界城市</string>
+    <string name="clock_empty_cities">點擊 + 追蹤世界各地的時間</string>
+    <string name="clock_search_cities_hint">搜尋城市或時區</string>
+    <string name="clock_city_picker_title">新增世界城市</string>
+    <string name="clock_no_cities_found">找不到相符的城市</string>
+    <string name="clock_today">今天</string>
+    <string name="clock_tomorrow">明天</string>
+    <string name="clock_yesterday">昨天</string>
+    <string name="clock_same_time">同本地時間</string>
+    <string name="clock_hours_ahead">快 %1$s 小時</string>
+    <string name="clock_hours_behind">慢 %1$s 小時</string>
+    <string name="clock_offset_ahead">快 %1$s</string>
+    <string name="clock_offset_behind">慢 %1$s</string>
+    <string name="clock_remove_city_cd">移除城市</string>
+    <string name="clock_local_timezone">本地時間</string>
+
+    <!-- Timer tab -->
+    <string name="timer_add_cd">新增計時器</string>
+    <string name="timer_default_label">計時器</string>
+    <string name="timer_label_hint">計時器標籤</string>
+    <string name="timer_edit_label_title">重新命名計時器</string>
+    <string name="timer_presets_title">快速開始</string>
+    <string name="timer_preset_min">%1$d分</string>
+    <string name="timer_expired_label">時間到</string>
+    <string name="timer_paused_label">已暫停</string>
+    <string name="timer_running_label">計時中</string>
+    <string name="timer_ready_label">就緒</string>
+    <string name="timer_new_sheet_title">建立計時器</string>
+    <string name="timer_backspace_cd">退格</string>
+    <string name="timer_unit_h">時</string>
+    <string name="timer_unit_m">分</string>
+    <string name="timer_unit_s">秒</string>
+
+    <!-- Stopwatch tab -->
+    <string name="stopwatch_lap_number">#%1$02d</string>
+    <string name="stopwatch_fastest">最快</string>
+    <string name="stopwatch_slowest">最慢</string>
+    <string name="stopwatch_laps_title">分圈記錄</string>
+    <string name="stopwatch_lap_split">單圈</string>
+    <string name="stopwatch_lap_total">總計</string>
+    <string name="stopwatch_current_lap">第 %1$d 圈 · %2$s</string>
+    <string name="stopwatch_laps_copied">已複製分圈記錄</string>
+
+    <!-- Settings sheet -->
+    <string name="settings_title">時鐘設定</string>
+    <string name="settings_show_analog">顯示類比錶盤</string>
+    <string name="settings_show_analog_desc">在時鐘分頁顯示動態類比錶盤與數位時間</string>
+    <string name="settings_default_snooze">預設貪睡間隔</string>
+    <string name="settings_auto_silence">響鈴自動靜音</string>
+    <string name="settings_auto_silence_value">%1$d 分鐘</string>
+    <string name="settings_volume_snooze">音量鍵貪睡</string>
+    <string name="settings_volume_snooze_desc">響鈴時按下音量鍵進入貪睡模式</string>
+    <string name="settings_volume_button_action">響鈴時音量鍵功能</string>
+    <string name="settings_volume_action_snooze">貪睡</string>
+    <string name="settings_volume_action_dismiss">關閉</string>
+    <string name="settings_volume_action_volume">調整音量</string>
+    <string name="settings_live_updates">狀態列即時動態通知</string>
+    <string name="settings_live_updates_active">計時器與碼錶執行時自動顯示即時膠囊</string>
+    <string name="settings_live_updates_permission">開啟通知權限以顯示狀態列即時膠囊</string>
+    <string name="settings_grant_permission">允許</string>
+
+    <!-- Notifications & Channels -->
+    <string name="channel_alarm_name">鬧鐘與計時提醒</string>
+    <string name="channel_alarm_desc">鬧鐘響鈴與計時器結束時的全螢幕提醒通知</string>
+    <string name="channel_alarm_missed_name">錯過的鬧鐘</string>
+    <string name="channel_alarm_missed_desc">鬧鐘自動靜音逾時後提醒您錯過的鬧鐘</string>
+    <string name="channel_alarm_upcoming_name">即將響鈴的鬧鐘</string>
+    <string name="channel_alarm_upcoming_desc">提前顯示即將響鈴的鬧鐘並支援一鍵提前關閉</string>
+    <string name="channel_timer_live_name">計時器即時動態通知</string>
+    <string name="channel_timer_live_desc">狀態列與通知欄中的即時倒數膠囊</string>
+    <string name="channel_stopwatch_live_name">碼錶即時動態通知</string>
+    <string name="channel_stopwatch_live_desc">狀態列與通知欄中的即時碼錶計時膠囊</string>
+    <string name="notif_timer_running_text">倒數計時中</string>
+    <string name="notif_timer_paused_text">已暫停 · 剩餘 %1$s</string>
+    <string name="notif_timer_multi_running_text">%1$d 個計時器執行中</string>
+    <string name="notif_stopwatch_title">碼錶</string>
+    <string name="notif_stopwatch_running_text">計時中</string>
+    <string name="notif_stopwatch_running_laps_text">計時中 · 已記 %1$d 圈</string>
+    <string name="notif_stopwatch_paused_text">已暫停 · %1$s</string>
+    <string name="notif_alarm_ringing_text">點按檢視 · 貪睡或關閉</string>
+    <string name="notif_timer_expired_title">計時器時間到</string>
+    <string name="notif_timer_expired_text">點按關閉提醒</string>
+    <string name="notif_missed_alarm_title">錯過的鬧鐘</string>
+    <string name="notif_upcoming_alarm_title">即將響鈴的鬧鐘</string>
+
+    <!-- Lockscreen Alert -->
+    <string name="alert_snooze_for">%1$d 分鐘後提醒</string>
+    <string name="alert_volume_hint">按音量鍵可延後提醒</string>
+    <string name="alert_volume_dismiss_hint">按音量鍵可關閉</string>
+    <string name="alert_slide_to_dismiss">向右滑動關閉</string>
+    <string name="alert_queued_more">另有 %1$d 個待處理提醒</string>
+</resources>

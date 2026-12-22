@@ -1,0 +1,302 @@
+/*
+ * Copyright (C) 2026 The AviumUI Project
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+package org.avium.clock.ui.screens
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.Switch
+import androidx.compose.material3.Text
+import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.platform.LocalConfiguration
+import androidx.compose.ui.platform.LocalHapticFeedback
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import org.avium.clock.R
+import org.avium.clock.data.ClockSettings
+import org.avium.clock.data.VolumeButtonAction
+import org.avium.clock.ui.components.ExpressiveChoicePill
+import org.avium.clock.ui.components.ExpressivePressSurface
+import org.avium.clock.ui.components.ExpressiveSegmentedItemSurface
+
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalLayoutApi::class)
+@Composable
+fun SettingsSheet(
+    settings: ClockSettings,
+    hasNotificationPermission: Boolean,
+    onUpdateSettings: ((ClockSettings) -> ClockSettings) -> Unit,
+    onRequestNotificationPermission: () -> Unit,
+    onDismiss: () -> Unit,
+) {
+    val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+    val haptic = LocalHapticFeedback.current
+    val isNarrow = LocalConfiguration.current.screenWidthDp < 360
+
+    ModalBottomSheet(
+        onDismissRequest = onDismiss,
+        sheetState = sheetState,
+        shape = RoundedCornerShape(topStart = 28.dp, topEnd = 28.dp),
+        containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
+    ) {
+        Box(
+            modifier = Modifier.fillMaxWidth(),
+            contentAlignment = Alignment.TopCenter,
+        ) {
+            Column(
+                modifier = Modifier
+                    .widthIn(max = 640.dp)
+                    .fillMaxWidth()
+                    .verticalScroll(rememberScrollState())
+                    .navigationBarsPadding()
+                    .padding(horizontal = if (isNarrow) 14.dp else 20.dp, vertical = 8.dp),
+                verticalArrangement = Arrangement.spacedBy(14.dp),
+            ) {
+                Text(
+                    text = stringResource(R.string.settings_title),
+                    style = MaterialTheme.typography.headlineSmall,
+                    color = MaterialTheme.colorScheme.onSurface,
+                )
+
+                // Display & Volume Button Controls MD3E segmented group
+                Column(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalArrangement = Arrangement.spacedBy(2.dp),
+                ) {
+                    ExpressiveSegmentedItemSurface(
+                        index = 0,
+                        count = 2,
+                        onClick = {
+                            onUpdateSettings { it.copy(showAnalogClock = !it.showAnalogClock) }
+                        },
+                        containerColor = MaterialTheme.colorScheme.surfaceContainer,
+                    ) {
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(horizontal = 16.dp, vertical = 14.dp),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(12.dp),
+                        ) {
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text(
+                                    text = stringResource(R.string.settings_show_analog),
+                                    style = MaterialTheme.typography.bodyLarge,
+                                    color = MaterialTheme.colorScheme.onSurface,
+                                )
+                                Text(
+                                    text = stringResource(R.string.settings_show_analog_desc),
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                )
+                            }
+                            Switch(
+                                checked = settings.showAnalogClock,
+                                onCheckedChange = { checked ->
+                                    haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                                    onUpdateSettings { it.copy(showAnalogClock = checked) }
+                                },
+                            )
+                        }
+                    }
+
+                    ExpressiveSegmentedItemSurface(
+                        index = 1,
+                        count = 2,
+                        onClick = null,
+                        containerColor = MaterialTheme.colorScheme.surfaceContainer,
+                    ) {
+                        Column(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(16.dp),
+                            verticalArrangement = Arrangement.spacedBy(10.dp),
+                        ) {
+                            Text(
+                                text = stringResource(R.string.settings_volume_button_action),
+                                style = MaterialTheme.typography.titleSmall,
+                                color = MaterialTheme.colorScheme.onSurface,
+                            )
+                            FlowRow(
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                verticalArrangement = Arrangement.spacedBy(8.dp),
+                            ) {
+                                ExpressiveChoicePill(
+                                    label = stringResource(R.string.settings_volume_action_snooze),
+                                    selected = settings.volumeButtonAction == VolumeButtonAction.SNOOZE,
+                                    onClick = {
+                                        onUpdateSettings { it.copy(volumeButtonAction = VolumeButtonAction.SNOOZE) }
+                                    },
+                                )
+                                ExpressiveChoicePill(
+                                    label = stringResource(R.string.settings_volume_action_dismiss),
+                                    selected = settings.volumeButtonAction == VolumeButtonAction.DISMISS,
+                                    onClick = {
+                                        onUpdateSettings { it.copy(volumeButtonAction = VolumeButtonAction.DISMISS) }
+                                    },
+                                )
+                                ExpressiveChoicePill(
+                                    label = stringResource(R.string.settings_volume_action_volume),
+                                    selected = settings.volumeButtonAction == VolumeButtonAction.VOLUME,
+                                    onClick = {
+                                        onUpdateSettings { it.copy(volumeButtonAction = VolumeButtonAction.VOLUME) }
+                                    },
+                                )
+                            }
+                        }
+                    }
+                }
+
+                // Snooze & Auto-silence MD3E segmented group with responsive FlowRow chips
+                Column(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalArrangement = Arrangement.spacedBy(2.dp),
+                ) {
+                    ExpressiveSegmentedItemSurface(
+                        index = 0,
+                        count = 2,
+                        onClick = null,
+                        containerColor = MaterialTheme.colorScheme.surfaceContainer,
+                    ) {
+                        Column(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(16.dp),
+                            verticalArrangement = Arrangement.spacedBy(10.dp),
+                        ) {
+                            Text(
+                                text = stringResource(R.string.settings_default_snooze),
+                                style = MaterialTheme.typography.titleSmall,
+                                color = MaterialTheme.colorScheme.onSurface,
+                            )
+                            FlowRow(
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                verticalArrangement = Arrangement.spacedBy(8.dp),
+                            ) {
+                                listOf(5, 10, 15).forEach { mins ->
+                                    ExpressiveChoicePill(
+                                        label = stringResource(R.string.alarm_snooze_minutes, mins),
+                                        selected = settings.defaultSnoozeMinutes == mins,
+                                        onClick = {
+                                            onUpdateSettings { it.copy(defaultSnoozeMinutes = mins) }
+                                        },
+                                    )
+                                }
+                            }
+                        }
+                    }
+
+                    ExpressiveSegmentedItemSurface(
+                        index = 1,
+                        count = 2,
+                        onClick = null,
+                        containerColor = MaterialTheme.colorScheme.surfaceContainer,
+                    ) {
+                        Column(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(16.dp),
+                            verticalArrangement = Arrangement.spacedBy(10.dp),
+                        ) {
+                            Text(
+                                text = stringResource(R.string.settings_auto_silence),
+                                style = MaterialTheme.typography.titleSmall,
+                                color = MaterialTheme.colorScheme.onSurface,
+                            )
+                            FlowRow(
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                verticalArrangement = Arrangement.spacedBy(8.dp),
+                            ) {
+                                listOf(5, 10, 15, 30).forEach { mins ->
+                                    ExpressiveChoicePill(
+                                        label = stringResource(R.string.settings_auto_silence_value, mins),
+                                        selected = settings.autoSilenceMinutes == mins,
+                                        onClick = {
+                                            onUpdateSettings { it.copy(autoSilenceMinutes = mins) }
+                                        },
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+
+                // Live Updates status segmented card
+                ExpressiveSegmentedItemSurface(
+                    index = 0,
+                    count = 1,
+                    onClick = if (!hasNotificationPermission) onRequestNotificationPermission else null,
+                    containerColor = MaterialTheme.colorScheme.surfaceContainer,
+                ) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(16.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(12.dp),
+                    ) {
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = stringResource(R.string.settings_live_updates),
+                                style = MaterialTheme.typography.titleSmall,
+                                color = MaterialTheme.colorScheme.onSurface,
+                            )
+                            Spacer(modifier = Modifier.height(2.dp))
+                            Text(
+                                text = if (hasNotificationPermission) {
+                                    stringResource(R.string.settings_live_updates_active)
+                                } else {
+                                    stringResource(R.string.settings_live_updates_permission)
+                                },
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                            )
+                        }
+                        if (!hasNotificationPermission) {
+                            ExpressivePressSurface(
+                                onClick = onRequestNotificationPermission,
+                                shape = CircleShape,
+                                color = MaterialTheme.colorScheme.secondaryContainer,
+                                contentColor = MaterialTheme.colorScheme.onSecondaryContainer,
+                                pressedScale = 0.93f,
+                            ) {
+                                Text(
+                                    text = stringResource(R.string.settings_grant_permission),
+                                    style = MaterialTheme.typography.labelLarge,
+                                    maxLines = 1,
+                                    softWrap = false,
+                                    modifier = Modifier.padding(horizontal = 16.dp, vertical = 9.dp),
+                                )
+                            }
+                        }
+                    }
+                }
+
+                Spacer(modifier = Modifier.height(12.dp))
+            }
+        }
+    }
+}
