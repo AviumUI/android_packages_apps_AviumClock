@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Expressive clock dial -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,26 A28,28 0 1,0 54,82 A28,28 0 1,0 54,26 Z" />
+    <!-- Outer subtle ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,27 A27,27 0 1,0 54,81 A27,27 0 1,0 54,27 Z"
+        android:strokeColor="#2B5EA7"
+        android:strokeWidth="3.5" />
+    <!-- Hour tick dots -->
+    <path
+        android:fillColor="#7594C8"
+        android:pathData="M54,32 a2,2 0 1,0 0,4 a2,2 0 1,0 0,-4 z M54,72 a2,2 0 1,0 0,4 a2,2 0 1,0 0,-4 z M32,54 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0 z M72,54 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0 z" />
+    <!-- Hour hand (pointing ~10 o'clock) -->
+    <path
+        android:pathData="M54,54 L42.5,45.5"
+        android:strokeColor="#1B3D70"
+        android:strokeLineCap="round"
+        android:strokeWidth="5" />
+    <!-- Minute hand (pointing ~2 o'clock) -->
+    <path
+        android:pathData="M54,54 L67.5,42"
+        android:strokeColor="#2B5EA7"
+        android:strokeLineCap="round"
+        android:strokeWidth="4" />
+    <!-- Center hub -->
+    <path
+        android:fillColor="#2B5EA7"
+        android:pathData="M54,49.5 A4.5,4.5 0 1,0 54,58.5 A4.5,4.5 0 1,0 54,49.5 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,52 A2,2 0 1,0 54,56 A2,2 0 1,0 54,52 Z" />
+</vector>
